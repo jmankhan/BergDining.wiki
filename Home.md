@@ -10,4 +10,4 @@ Database
 
 Periodic Updates
 
-Endpoints
+[Endpoints](https://github.com/jmankhan/BergDining/wiki/Endpoints)
