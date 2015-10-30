@@ -4,16 +4,16 @@ There will be a status parameter with values like "available", "error", "no conn
 
 An example JSON string:
 
-{
+    {
 
-   "status": "available",
+       "status": "available",
 
-   "menu": 
+       "menu": 
 
-       [ "Lunch": [ {"pizza": "Chef's Table", "Week 3"}, {"soup": "Mangia Mangia", "Week 3"],
+           [ "Lunch": [ {"pizza": "Chef's Table", "Week 3"}, {"soup": "Mangia Mangia", "Week 3"],
 
-         "Dinner": [ {"pasta": "Grille", "Week 3"}, {"salad": "Noshery North", "Week 3"]
+             "Dinner": [ {"pasta": "Grille", "Week 3"}, {"salad": "Noshery North", "Week 3"]
 
-       ]
+           ]
 
-}
+    }
