@@ -11,3 +11,5 @@ Database
 Periodic Updates
 
 [Endpoints](https://github.com/jmankhan/BergDining/wiki/Endpoints)
+
+[Additional Resources](https://github.com/jmankhan/BergDining/wiki/Additional-Resources)
