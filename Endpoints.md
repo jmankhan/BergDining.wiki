@@ -6,7 +6,7 @@ An example JSON string:
 
     {
 
-       "status": "available",
+       "status": 200,
 
        "menu": 
 
