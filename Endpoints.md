@@ -10,9 +10,27 @@ An example JSON string:
 
        "menu": 
 
-           [ "Lunch": [ {"pizza": "Chef's Table", "Week 3"}, {"soup": "Mangia Mangia", "Week 3"],
+           [ 
 
-             "Dinner": [ {"pasta": "Grille", "Week 3"}, {"salad": "Noshery North", "Week 3"]
+               "Lunch": 
+               
+               [ 
+                  
+                   {"meal": "pizza", "station": "Chef's Table", "week": "3"},
+                   
+                    "meal": "salad", "station": "Wildfire Grille", "week": "3"}
+ 
+                ],
+     
+             "Dinner": 
+
+                 [ 
+
+                    {"meal": "pasta", "station": "Mangia Mangia", "week": "3"}, 
+
+                    {"meal": "salad", "station": "Noshery North", "week": "3"}
+ 
+                 ]
 
            ]
 
