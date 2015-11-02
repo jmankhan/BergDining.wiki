@@ -4,6 +4,8 @@ This is a project for CSI 210: Software Engineering. This repository holds the s
 
 [Scraping](https://github.com/jmankhan/BergDining/wiki/Scraping)
 
+[Git Workflow](https://github.com/jmankhan/BergDining/wiki/Git-Workflow)
+
 Caching
 
 Database
