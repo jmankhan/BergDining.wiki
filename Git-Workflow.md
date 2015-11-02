@@ -2,7 +2,7 @@
 
 This is the basic workflow we will have for adding a new feature to the project. It is very important to avoid conflicts because they are almost always a huge headache that usually result in deleting the project version you are at right now and redownloading, then copy pasting the code back in.... which sucks.
 
-Edit: I realize the picture probably isn't that clear. A conflict is when there is code on the working branch (e.g. master) that is in place of code that you have. For example, Dev 1 writes "print(5);" in the main method and pushes it to "feature1". Dev 2 writes "print(10)" and pushed it to "feature2". Dev1 merges. Dev2 merges. Now there is a conflict because it is unclear which feature should take precedence, even if Dev1 merges first.
+Edit: I realize the picture probably isn't that clear. A conflict is when there is code on the working branch (e.g. master) that is in place of code that you have. For example, Dev 1 writes "print(5);" in the main method and pushes it to "feature1". Dev 2 writes "print(10)" and pushed it to "feature2". Dev1 merges. Dev2 merges. Now there is a conflict because it is unclear which feature should take precedence, even if Dev1 merges first. For this reason, we will try to work on separate files when possible.
 
 Anyways, the commands listed in the pictures should be done generally in that order. I'll give a basic overview for the most common commands, and you can look up other ones.
 
