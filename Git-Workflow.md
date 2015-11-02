@@ -1,0 +1,28 @@
+![Git Workflow](http://i.imgur.com/S5RMNkM.png)
+
+This is the basic workflow we will have for adding a new feature to the project. It is very important to avoid conflicts because they are almost always a huge headache that usually result in deleting the project version you are at right now and redownloading, then copy pasting the code back in.... which sucks.
+
+Anyways, the commands listed in the pictures should be done generally in that order. I'll give a basic overview for the most common commands, and you can look up other ones.
+
+    git add --all = add any new files in the current directory to the git file
+
+    git commit -m "message" = 'save' the state of the project to your local repo. Adding a good message of what   
+    you've done is important. I usually try to get a full sentence description in
+
+    git push origin master = 'push' your most recent commit ('origin') to the 'master' branch. Don't do this in   
+    our workflow. The master branch is only for completed features, we should only have deployable code in there
+
+    git branch "feature1" = create a new branch called "feature1". This does not switch your current repo to that 
+    branch
+
+    git checkout "feature1" = switch the current repo to the "feature1" branch. Any commits you make will now save 
+    to that branch only
+
+    git merge "feature1" master = avoid doing this when possible. Submit a pull request through github, and 
+    @jmankhan will make sure the merge goes through properly.
+ 
+    git pull origin master - download the most recent code on the master branch. you can download code from any 
+    branch by replacing master with the branch name (e.g. "feature1")
+
+    git status - tells you what branch you are on, what files are in your repo (and which ones aren't), what your 
+    commit version is, if you have the most recent master branch, and more.
